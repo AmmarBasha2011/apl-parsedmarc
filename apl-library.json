@@ -1,0 +1,20 @@
+{
+  "name": "parsedmarc",
+  "package": "parsedmarc",
+  "version": "1.0.0",
+  "title": "مكتبة parsedmarc — مكتبة parsedmarc للغة APL للغة APL",
+  "description": "مكتبة parsedmarc للغة APL. كلمات عربية للغة APL تلف حزمة parsedmarc.",
+  "entry": "parsedmarc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "parsedmarc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parsedmarc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parsedmarc"
+}
