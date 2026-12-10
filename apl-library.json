@@ -3,7 +3,7 @@
  "package": "parsedmarc",
  "version": "1.0.0",
  "title": "مكتبة parsedmarc للغة APL",
- "description": "مكتبة parsedmarc للغة APL. كلمات عربية للغة APL تلف حزمة parsedmarc.",
+ "description": "تحليل تقارير DMARC بأسماء عربية: التجميع والفشل وTLS.",
  "entry": "parsedmarc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
